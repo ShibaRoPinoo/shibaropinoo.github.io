@@ -55,3 +55,29 @@ section{display:block;padding:6mm 0}h2{font-size:19pt;margin-bottom:12pt}h3,.edu
 }
 @media print{body{background:white;color:#142e2b}.wrap{width:100%}.landscape{padding:0}.landscape:after,.skip,figcaption,dialog,.actions svg,.projects span,h1 span{display:none}.eyebrow{display:block;letter-spacing:0;text-transform:none;color:#223}.eyebrow:after{content:" · Santiago, Chile"}figure{rotate:0;box-shadow:none;background:transparent;padding:0}.actions .cta{background:none;padding:0;color:#173d3b}.actions a:after{color:#234c4b}.projects{display:grid}.projects article{padding:0}.projects article+article{margin:0}.projects small{display:block;color:#254440;font-size:9pt}.projects h3{font-size:13pt}.job strong{color:#173d3b}h1:after{margin-left:8px}.job,.projects,.edu,.skills{grid-auto-rows:auto}.job{gap:2%}h2{margin-bottom:16pt}.job strong{font-size:10.6pt}}
 @media print{.eyebrow span{color:#223}.projects h3{font-size:13pt}figure{width:26mm}.hero p{max-width:80%}}
+.printed-work{display:none}
+.shopgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:46px 4%}
+.boutique>a:first-child{width:100%;display:block}
+.boutique img{display:block;width:100%;height:auto;border:1px solid var(--stroke)}
+.boutique>a>div{display:flex;flex-wrap:wrap;gap:6px 15px;align-items:baseline;margin:18px 0 10px}
+.boutique h3{margin:0}
+.boutique small{font-size:15px;color:var(--rust);font-style:italic;font-family:Book,Georgia,serif}
+.boutique p{max-width:56ch;text-wrap:pretty}
+@media(max-width:740px){.shopgrid{grid-template-columns:1fr;gap:33px}}
+@media(max-width:740px){header .wrap{flex-wrap:wrap;padding-bottom:8px}nav{display:flex;order:3;width:100%;justify-content:space-between;gap:4px;padding:7px 0 3px;font-size:clamp(11px,3.2vw,14px)}nav a{padding:5px 0}nav a:last-child{display:none}}
+@media print{.printed-work{display:block;padding:5mm 0;border-bottom:1px solid var(--stroke)}.printed-work h2{margin-bottom:6pt}.printed-work a{display:inline-block;color:#234c4b;text-decoration:underline;margin-top:4pt}.hero p{max-width:82%}section{padding:5mm 0}section h2{margin-bottom:11pt}}
+.venture{border-bottom:1px solid var(--stroke);padding-bottom:30px;margin-bottom:32px}
+.venture strong{display:block;color:var(--rust);font-weight:550;margin:5px 0 12px}
+.venture div{display:flex;align-items:center;gap:22px;margin-top:13px}
+.venture a{display:inline-flex;align-items:center;gap:6px;font-size:15px;color:var(--rust);font-weight:650}
+@media print{
+.venture{position:relative;padding:0 0 10pt;margin:0 0 12pt}
+.venture strong{color:#173d3b;font-size:10pt;margin:2pt 0 5pt}
+.venture div{position:absolute;top:0;right:0;margin:0}
+.venture a{font-size:10pt;color:#234c4b;text-decoration:underline}
+.venture svg,.venture a[href^="#"]{display:none}
+.venture h3{font-size:14pt}
+.printed-work{padding:9pt 0}.printed-work h2{display:none}
+#work{padding-bottom:10pt}
+.skills,.edu{gap:10pt 18pt}
+}
